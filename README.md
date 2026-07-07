@@ -1,16 +1,16 @@
-## Hi there 👋
+# 안녕하세요. 이선욱입니다. 👋
 
-<!--
-**lsu7404/lsu7404** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+자동화 설비 설계 경험을 바탕으로
+스마트팩토리 및 MES 운영 직무를 준비하고 있습니다.
 
-Here are some ideas to get you started:
+## 관심 분야
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Smart Factory
+- MES
+- Manufacturing Data Analysis
+- Python
+- SQL
+
+## 프로젝트
+
+- 제조 설비 예지보전 데이터 분석(2026.06 ~ 2026.07)
