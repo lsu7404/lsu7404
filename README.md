@@ -48,7 +48,7 @@ https://github.com/lsu7404/SmartFactory_Portfolio
 - Python
 - Excel VBA
 
-### Engineering
+### Engineering Tools
 
 - AutoCAD
 - Autodesk Inventor
