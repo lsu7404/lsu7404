@@ -43,15 +43,30 @@ https://github.com/lsu7404/SmartFactory_Portfolio
 
 ## 🛠 Skills
 
-### Programming
-
-- Python
-- Excel VBA
 
 ### Engineering Tools
 
 - AutoCAD
 - Autodesk Inventor
+
+### Data
+Excel (상급)
+Excel VBA (업무 자동화)
+Python (기초)
+SQL (기초)
+
+### Manufacturing
+자동화 설비 설계
+제조 공정 이해
+BOM 관리
+ERP 활용
+
+### AI
+생성형 AI(ChatGPT) 활용
+코드 검토 및 수정
+업무 자동화 아이디어 도출
+데이터 분석 프로젝트 수행
+문서화 및 발표자료 작성
 
 ---
 
